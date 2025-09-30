@@ -16,7 +16,7 @@ This project was designed using **Lightning App Builder**, **Reports**, and **Da
 
 ---
 
-## 🛠 Features
+##  Features
 - **Custom Lightning App**: Named *Sales Dashboard*, with standard and custom tabs  
 - **Tabs Included**:
   - Leads  
