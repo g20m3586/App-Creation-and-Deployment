@@ -40,21 +40,9 @@ The central dashboard is built from custom reports and provides actionable insig
    - *Opportunities by Stage* → Funnel chart  
    - Visualises overall sales pipeline
 
-2. **Win Rate**  
-   - *Closed Won vs Closed Lost* → Donut chart  
-   - Highlights success ratio and underperforming deals
-
-3. **Lead Conversion Health**  
+2. **Lead Conversion Health**  
    - *Leads by Status* → Bar chart  
    - Tracks where leads are in the sales funnel
-
-4. **Target Progress**  
-   - *Target vs Actual* → Gauge chart  
-   - Monitors progress toward quarterly/annual goals
-
-5. **Team/Regional Performance**  
-   - *Opportunities by Owner/Region* → Bar chart  
-   - Identifies top performers and regions that need attention  
 
 ---
 
@@ -80,39 +68,32 @@ The custom Home Page was designed with a **two-column layout** for balance:
 ---
 
 ##  Screenshots
-> _(Replace placeholders with actual screenshots once captured)_
 
-- App Manager setup  
-  ![App Manager Setup](./screenshots/app-manager.png)  
 
-- Navigation Menu configuration  
-  ![Navigation Menu](./screenshots/navigation-menu.png)  
+- App Manager setup
+  
+  <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1cba1082-d053-44b2-82e8-7ee0e97c073d" />
+  <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/447fdfbd-e9d6-49a4-ba94-1749494009ce" />
 
-- Custom Home Page in Lightning App Builder  
-  ![Home Page Builder](./screenshots/home-page-builder.png)  
+  
 
-- Sales Dashboard view (Pipeline, KPIs, Leads, Win/Loss)  
-  ![Sales Dashboard](./screenshots/sales-dashboard.png)  
+- Navigation Menu configuration
+  
+  <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ffbdf876-cca4-4ab5-98cd-90ef0ae9d0a7" />
 
-- Test user access verification  
-  ![Test User Access](./screenshots/test-user.png)  
+- Custom Home Page in Lightning App Builder
+  
+  <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/97d39a41-2386-476d-a2b9-5cb468004690" />
+  <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/667ce326-2193-4f48-b6cc-321c9240a220" />
 
----
+
+
+- Sales Dashboard view (Pipeline, KPIs, Leads, Win/Loss)
+  
+  <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9749cce7-2e0d-46d9-8e6c-2b1dfcca2b5a" />
+ ---
 
 ##  Access & Permissions
 - Dashboard and reports stored in a shared folder: **Sales Dashboard**  
 - User permissions ensured via profile assignment (Leads, Opportunities, Accounts, and custom objects)  
 - Component visibility rules applied where necessary  
-
----
-
-##  Repository Structure
-```bash
-sales-dashboard-app/
-├── README.md
-├── screenshots/
-│   ├── app-manager.png
-│   ├── navigation-menu.png
-│   ├── home-page-builder.png
-│   ├── sales-dashboard.png
-│   └── test-user.png
